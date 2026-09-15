@@ -1,0 +1,19 @@
+services:
+  postgres:
+    image: postgres
+    container_name: creatorai-postgres
+    restart: unless-stopped
+
+    environment:
+      POSTGRES_DB: creatorai_dev
+      POSTGRES_USER: creatorai
+      POSTGRES_PASSWORD: creatorai_password
+
+    ports:
+      - "5432:5432"
+
+    volumes:
+      - postgres_data:/var/lib/postgresql
+
+volumes:
+  postgres_data:

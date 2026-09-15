@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: creatorai
+
+  profiles:
+    active: dev
