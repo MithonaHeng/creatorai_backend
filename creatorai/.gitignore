@@ -4,6 +4,13 @@ target/
 !**/src/main/**/target/
 !**/src/test/**/target/
 
+# Local configuration
+application-local.yml
+
+# Environment files
+.env
+*.local
+
 ### STS ###
 .apt_generated
 .classpath
